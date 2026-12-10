@@ -2,7 +2,6 @@
 Jamie Coulter
  */
 
-@import url("https://fonts.googleapis.com/css?family=Montserrat:300,400,700");
 .solar_systm {
   transform-style: preserve-3d;
   pointer-events: none;
@@ -137,31 +136,31 @@ body label {
   cursor: pointer;
 }
 body label.mercury > .preview {
-  background: url("https://www.solarsystemscope.com/images/textures/full/2k_makemake_fictional.jpg") !important;
+  background: radial-gradient(circle at 29% 28%, #eee2d7, #958982 42%, #574a49 67%, #1e2029) !important;
 }
 body label.venus > .preview {
-  background: url("https://nasa3d.arc.nasa.gov/shared_assets/images/ven0aaa2/ven0aaa2-copy-428-321.jpg") !important;
+  background: repeating-linear-gradient(160deg,#d99a53 0%,#ffc288 8%,#a95724 15%,#ed9853 23%) !important;
 }
 body label.earth > .preview {
-  background: url("https://img00.deviantart.net/04ef/i/2009/114/3/e/new_earth_texture_map_by_lightondesigns.jpg") !important;
+  background: radial-gradient(ellipse at 25% 34%,#8aac65 4%,transparent 24%),radial-gradient(ellipse at 66% 55%,#a3ba70 1%,#5a936a 10%,transparent 26%),radial-gradient(ellipse at 35% 15%,#d4ebef,#266fb9 42%,#12305f 77%,#081b3b) !important;
 }
 body label.mars > .preview {
-  background: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/mars_texture.jpg") !important;
+  background: radial-gradient(ellipse at 58% 46%,#ad633c,transparent 33%),radial-gradient(circle at 31% 24%,#f2b082,#be5e39 51%,#7e362e 70%,#37212b) !important;
 }
 body label.jupiter > .preview {
-  background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg") !important;
+  background: repeating-linear-gradient(173deg,#936047 0%,#e6b49a 7%,#fff0d9 12%,#ae7258 20%,#c58669 26%) !important;
 }
 body label.saturn > .preview {
-  background: url("https://www.solarsystemscope.com/images/textures/full/2k_saturn.jpg") !important;
+  background: repeating-linear-gradient(178deg,#dcc49a 0%,#e9ce9f 9%,#af946e 18%,#d8b67d 24%) !important;
 }
 body label.uranus > .preview {
-  background: url("https://img00.deviantart.net/957c/i/2017/165/4/9/uranus_texture_map_by_jcpag2010-db7yjwb.png") !important;
+  background: radial-gradient(circle at 36% 24%,#d1eff0,#89c9cf 49%,#4e93ae 72%,#3f667a) !important;
 }
 body label.neptune > .preview {
-  background: url("https://img00.deviantart.net/f068/i/2017/165/b/c/neptune_texture_map_by_jcpag2010-dbcjcv5.png") !important;
+  background: repeating-linear-gradient(169deg,#25478d 0%,#507dc2 8%,#819ad1 15%,#425eaa 21%,#293a78 26%) !important;
 }
 body label.pluto > .preview {
-  background: url("https://pre00.deviantart.net/4677/th/pre/f/2015/314/4/e/pluto_map__2015_nov_10__by_snowfall_the_cat-d918tlb.png") !important;
+  background: radial-gradient(ellipse at 55% 42%,#e8d9bd,transparent 26%),radial-gradient(circle at 28% 22%,#d9cbb3,#ac8b75 47%,#6c554e 76%,#322b36) !important;
 }
 body label.menu {
   color: white;
@@ -1820,15 +1819,15 @@ body .solar_systm .planet .trajectory {
   opacity: 0;
 }
 body .solar_systm .planet.mercury {
-  background: url("https://www.solarsystemscope.com/images/textures/full/2k_makemake_fictional.jpg");
+  background: radial-gradient(circle at 29% 28%, #eee2d7, #958982 42%, #574a49 67%, #1e2029);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
 }
 body .solar_systm .planet.venus {
-  background: url("https://nasa3d.arc.nasa.gov/shared_assets/images/ven0aaa2/ven0aaa2-copy-428-321.jpg");
+  background: repeating-linear-gradient(160deg,#d99a53 0%,#ffc288 8%,#a95724 15%,#ed9853 23%);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #ffcb9c inset, 0 0px 23px 4px #ffcb9c inset, 0 -10px 130px #b85a07;
 }
 body .solar_systm .planet.earth {
-  background: url("https://img00.deviantart.net/04ef/i/2009/114/3/e/new_earth_texture_map_by_lightondesigns.jpg");
+  background: radial-gradient(ellipse at 25% 34%,#8aac65 4%,transparent 24%),radial-gradient(ellipse at 66% 55%,#a3ba70 1%,#5a936a 10%,transparent 26%),radial-gradient(ellipse at 35% 15%,#d4ebef,#266fb9 42%,#12305f 77%,#081b3b);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #8cbaff inset, 0 0px 23px 4px #8cbaff inset, 0 -10px 130px #7894a9;
 }
 body .solar_systm .planet.earth .trajectory.m {
@@ -1841,7 +1840,7 @@ body .solar_systm .planet.earth .moon {
   left: 800px;
   top: -160px;
   transform: scale(0.45);
-  background: url("https://img2.cgtrader.com/items/702173/682fad2a11/92k-moon-color-map-3d-model.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1849,7 +1848,7 @@ body .solar_systm .planet.earth .moon h3 {
   color: #26daaa;
 }
 body .solar_systm .planet.mars {
-  background: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/mars_texture.jpg");
+  background: radial-gradient(ellipse at 58% 46%,#ad633c,transparent 33%),radial-gradient(circle at 31% 24%,#f2b082,#be5e39 51%,#7e362e 70%,#37212b);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #e86363 inset, 0 0px 23px 4px #e86363 inset, 0 -10px 130px #6b261a;
 }
 body .solar_systm .planet.mars .moon h3 {
@@ -1859,7 +1858,7 @@ body .solar_systm .planet.mars .deimos {
   left: 900px;
   top: -100px;
   transform: scale(0.45);
-  background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1879,12 +1878,12 @@ body .solar_systm .planet.mars .phoebos {
   left: 100px;
   top: -160px;
   transform: scale(0.5);
-  background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
 body .solar_systm .planet.jupiter {
-  background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+  background: repeating-linear-gradient(173deg,#936047 0%,#e6b49a 7%,#fff0d9 12%,#ae7258 20%,#c58669 26%);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
 }
 body .solar_systm .planet.jupiter .moon h3 {
@@ -1912,7 +1911,7 @@ body .solar_systm .planet.jupiter .lo {
   left: 100px;
   top: -100px;
   transform: scale(0.4);
-  background: url("http://stevealbers.net/albers/sos/jupiter/io/io_rgb_cyl.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1920,7 +1919,7 @@ body .solar_systm .planet.jupiter .europa {
   left: 400px;
   top: -210px;
   transform: scale(0.45);
-  background: url("http://i.imgur.com/ZZBiHOH.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1928,12 +1927,12 @@ body .solar_systm .planet.jupiter .ganymede {
   left: 900px;
   top: -70px;
   transform: scale(0.4);
-  background: url("https://vignette.wikia.nocookie.net/planet-texture-maps/images/1/14/Ganymede.jpg/revision/latest?cb=20180104001948");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
 body .solar_systm .planet.saturn {
-  background: url("https://www.solarsystemscope.com/images/textures/full/2k_saturn.jpg");
+  background: repeating-linear-gradient(178deg,#dcc49a 0%,#e9ce9f 9%,#af946e 18%,#d8b67d 24%);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
 }
 body .solar_systm .planet.saturn .moon h3 {
@@ -1961,7 +1960,7 @@ body .solar_systm .planet.saturn .titan {
   left: 100px;
   top: -100px;
   transform: scale(0.4);
-  background: url("https://pre00.deviantart.net/bea3/th/pre/i/2017/057/7/f/titan_texture_map_8k_by_fargetanik-db0f8m0.png");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1969,7 +1968,7 @@ body .solar_systm .planet.saturn .dione {
   left: 400px;
   top: -210px;
   transform: scale(0.45);
-  background: url("https://www.jpl.nasa.gov/spaceimages/images/wallpaper/PIA12577-640x350.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -1977,12 +1976,12 @@ body .solar_systm .planet.saturn .enceladus {
   left: 900px;
   top: -70px;
   transform: scale(0.4);
-  background: url("https://img.purch.com/w/660/aHR0cDovL3d3dy5zcGFjZS5jb20vaW1hZ2VzL2kvMDAwLzA0NC8yMzkvb3JpZ2luYWwvZW5jZWxhZHVzLW1hcC1jYXNzaW5pLmpwZw==");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
 body .solar_systm .planet.uranus {
-  background: url("https://img00.deviantart.net/957c/i/2017/165/4/9/uranus_texture_map_by_jcpag2010-db7yjwb.png");
+  background: radial-gradient(circle at 36% 24%,#d1eff0,#89c9cf 49%,#4e93ae 72%,#3f667a);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(127, 188, 171, 0.6);
 }
 body .solar_systm .planet.uranus .moon h3 {
@@ -2010,7 +2009,7 @@ body .solar_systm .planet.uranus .miranda {
   left: 100px;
   top: -100px;
   transform: scale(0.4);
-  background: url("http://celestia.simulatorlabbs.com/CelSL/textures/medres/miranda.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -2018,7 +2017,7 @@ body .solar_systm .planet.uranus .ariel {
   left: 400px;
   top: -210px;
   transform: scale(0.45);
-  background: url("http://celestia.freedoors.org/Celestia-Doors/textures/medres/ariel.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -2026,12 +2025,12 @@ body .solar_systm .planet.uranus .umbriel {
   left: 900px;
   top: -70px;
   transform: scale(0.4);
-  background: url("http://celestia.freedoors.org/Celestia-Doors/textures/medres/titania.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
 body .solar_systm .planet.neptune {
-  background: url("https://www.solarsystemscope.com/images/textures/full/2k_neptune.jpg");
+  background: repeating-linear-gradient(169deg,#25478d 0%,#507dc2 8%,#819ad1 15%,#425eaa 21%,#293a78 26%);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px #2d4153;
 }
 body .solar_systm .planet.neptune .moon h3 {
@@ -2059,7 +2058,7 @@ body .solar_systm .planet.neptune .triton {
   left: 100px;
   top: -100px;
   transform: scale(0.4);
-  background: url("https://img00.deviantart.net/b934/i/2016/198/b/0/triton_texture_map_14k_by_fargetanik-daac9tm.png");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -2067,7 +2066,7 @@ body .solar_systm .planet.neptune .proteus {
   left: 400px;
   top: -210px;
   transform: scale(0.45);
-  background: url("http://2.bp.blogspot.com/-NrsDNbSk8TU/VKmLHdOgw0I/AAAAAAAAHvY/dod1Kqv2Ta8/s1600/NereidTxt2.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
@@ -2075,12 +2074,12 @@ body .solar_systm .planet.neptune .nereid {
   left: 900px;
   top: -70px;
   transform: scale(0.4);
-  background: url("http://4.bp.blogspot.com/-3eyaVs4az74/VKmMpLo6FYI/AAAAAAAAHvs/zK5NTllQYnk/s1600/NereidTxt.jpg");
+  background: radial-gradient(circle at 34% 26%,#d8d9db,#8c8c93 49%,#4f4d5a 75%,#252330);
   z-index: -1;
   box-shadow: 0px -30px 30px 10px black inset;
 }
 body .solar_systm .planet.pluto {
-  background: url("https://pre00.deviantart.net/4677/th/pre/f/2015/314/4/e/pluto_map__2015_nov_10__by_snowfall_the_cat-d918tlb.png");
+  background: radial-gradient(ellipse at 55% 42%,#e8d9bd,transparent 26%),radial-gradient(circle at 28% 22%,#d9cbb3,#ac8b75 47%,#6c554e 76%,#322b36);
   box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px #2d4153;
 }
 body .solar_systm .planet_description {
@@ -2270,3 +2269,68 @@ body .panel p {
   font-size: 12px;
   line-height: 20px;
 }
+
+/* Keep the original planet scene usable without third-party image servers. */
+body .detail-illustration { min-height: 124px; margin: 20px 0; border-radius: 12px; }
+body .detail-illustration.mercury, body .mobile-planet.mercury { background: radial-gradient(circle at 29% 28%, #eee2d7, #958982 42%, #574a49 67%, #1e2029); }
+body .detail-illustration.venus, body .mobile-planet.venus { background: repeating-linear-gradient(160deg,#d99a53 0%,#ffc288 8%,#a95724 15%,#ed9853 23%); }
+body .detail-illustration.earth, body .mobile-planet.earth { background: radial-gradient(ellipse at 25% 34%,#8aac65 4%,transparent 24%),radial-gradient(ellipse at 66% 55%,#a3ba70 1%,#5a936a 10%,transparent 26%),radial-gradient(ellipse at 35% 15%,#d4ebef,#266fb9 42%,#12305f 77%,#081b3b); }
+body .detail-illustration.mars, body .mobile-planet.mars { background: radial-gradient(ellipse at 58% 46%,#ad633c,transparent 33%),radial-gradient(circle at 31% 24%,#f2b082,#be5e39 51%,#7e362e 70%,#37212b); }
+body .detail-illustration.jupiter, body .mobile-planet.jupiter { background: repeating-linear-gradient(173deg,#936047 0%,#e6b49a 7%,#fff0d9 12%,#ae7258 20%,#c58669 26%); }
+body .detail-illustration.saturn, body .mobile-planet.saturn { background: repeating-linear-gradient(178deg,#dcc49a 0%,#e9ce9f 9%,#af946e 18%,#d8b67d 24%); }
+body .detail-illustration.uranus, body .mobile-planet.uranus { background: radial-gradient(circle at 36% 24%,#d1eff0,#89c9cf 49%,#4e93ae 72%,#3f667a); }
+body .detail-illustration.neptune, body .mobile-planet.neptune { background: repeating-linear-gradient(169deg,#25478d 0%,#507dc2 8%,#819ad1 15%,#425eaa 21%,#293a78 26%); }
+body .detail-illustration.pluto, body .mobile-planet.pluto { background: radial-gradient(ellipse at 55% 42%,#e8d9bd,transparent 26%),radial-gradient(circle at 28% 22%,#d9cbb3,#ac8b75 47%,#6c554e 76%,#322b36); }
+body .panel { z-index: 20; box-sizing: border-box; width: min(420px, 100vw); padding: 24px clamp(20px, 5vw, 56px); height: 100dvh; overflow-y: auto; }
+body .details-close { color: #0a1430; background: #eef1f8; border: 1px solid #9aadc8; border-radius: 4px; cursor: pointer; padding: 6px 12px; }
+body input[type=radio][name=planet]:focus-visible + label,
+body label[role="button"]:focus-visible { outline: 2px solid #a3dcff; outline-offset: 3px; }
+body .logo { pointer-events: none; z-index: 8; }
+html, body { margin: 0; overflow: hidden; }
+body { position: fixed; inset: 0; }
+body .mobile-summary { display: none; }
+@media (max-width: 700px) {
+  html, body { height: 100%; }
+  body .logo { top: 16px; }
+  body label.menu:nth-of-type(n) {
+    top: calc(100% - 154px + var(--row) * 43px);
+    left: calc(4% + var(--col) * 31%);
+    width: 30%; min-height: 40px;
+    display: grid; place-items: center; z-index: 9;
+    border-radius: 8px; border: 1px solid #343948; box-sizing: border-box;
+    background: #131720; opacity: 1;
+  }
+  body label.menu.mercury { --row: 0; --col: 0; }
+  body label.menu.venus { --row: 0; --col: 1; }
+  body label.menu.earth { --row: 0; --col: 2; }
+  body label.menu.mars { --row: 1; --col: 0; }
+  body label.menu.jupiter { --row: 1; --col: 1; }
+  body label.menu.saturn { --row: 1; --col: 2; }
+  body label.menu.uranus { --row: 2; --col: 0; }
+  body label.menu.neptune { --row: 2; --col: 1; }
+  body label.menu.pluto { --row: 2; --col: 2; }
+  body label.menu h3, body label.menu:after, body label.menu:before, body label.menu .preview, body label.menu .pip { display: none !important; }
+  body label.menu .info { position: static; }
+  body label.menu h2 { margin: 0; color: #dce1ef; opacity: 1; }
+  body input[name=planet]:checked + label.menu { border-color: #a2c1ef; background: #253856; }
+  body .solar { display: none; }
+  body .mobile-summary {
+    position: absolute; top: 62px; bottom: 165px; inset-inline: 0; box-sizing: border-box;
+    display: grid; justify-items: center; align-content: center; gap: 6px;
+    padding: 12px 24px; text-align: center; color: #eef3ff;
+    overflow-y: auto; background: radial-gradient(ellipse at 50% 30%, #141b31, transparent 68%);
+  }
+  body .mobile-summary h2 { margin: 0; font-size: clamp(28px, 9vw, 42px); letter-spacing: -.035em; }
+  body .summary-kind { text-transform: uppercase; color: #a3afc8; font-size: 11px; letter-spacing: .12em; margin: 0; }
+  body .summary-description { max-width: 35ch; margin: 0; font-size: 14px; line-height: 1.45; color: #c1cbe0; }
+  body .mobile-planet { width: min(42vw, 24dvh, 220px); aspect-ratio: 1; border-radius: 50%; margin-bottom: 4px; box-shadow: inset -1.2em -1em 1.8em #0009, 0 0 2em #527bc32e; }
+  body .mobile-read { margin: 8px 0; border: 1px solid #41587b; color: #edf5ff; background: #203451; border-radius: 8px; padding: 9px 16px; cursor: pointer; }
+  body .mobile-read:focus-visible { outline: 2px solid #a3dcff; outline-offset: 3px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body *, body *::before, body *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+}
+
+/* Off-canvas panels must not expand the root scrollable bounds. */
+body .panel { display: none; }
+body .read:checked + label + input + .panel { display: block; }
